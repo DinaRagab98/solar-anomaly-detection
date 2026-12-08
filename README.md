@@ -7,7 +7,6 @@ The component focuses on identifying abnormal solar power generation patterns an
 
 ## My Contributions
 - Performed data preprocessing and data quality checks.
-- Conducted exploratory data analysis (EDA).
 - Engineered relevant features for anomaly detection.
 - Developed and evaluated machine learning models.
 - Compared model performance using classification evaluation metrics.
